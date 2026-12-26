@@ -1,0 +1,47 @@
+@import "tailwindcss";
+
+:root {
+  --paper: #f6f3ec;
+  --ink: #1c2430;
+  --muted: #5c6570;
+  --line: #ddd6c8;
+  --card: #fffcf7;
+  --forest: #1f4d3a;
+  --forest-soft: #e7efe9;
+  --due: #8a3b2a;
+  --credit: #1f4d3a;
+}
+
+@theme inline {
+  --color-paper: var(--paper);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-line: var(--line);
+  --color-card: var(--card);
+  --color-forest: var(--forest);
+  --color-forest-soft: var(--forest-soft);
+  --color-due: var(--due);
+  --font-sans: var(--font-source-sans);
+  --font-serif: var(--font-source-serif);
+}
+
+html,
+body {
+  background: var(--paper);
+  color: var(--ink);
+}
+
+body {
+  font-family: var(--font-source-sans), "Segoe UI", sans-serif;
+}
+
+input,
+select,
+textarea,
+button {
+  font: inherit;
+}
+
+.money {
+  font-variant-numeric: tabular-nums;
+}

@@ -1,0 +1,19 @@
+{
+  "building": {
+    "name": "Maple Ridge Plaza",
+    "address": "1840 West Maple Ridge Road, Fort Collins, CO 80526",
+    "totalRsf": 18500,
+    "periodStart": "2025-01-01",
+    "periodEnd": "2025-12-31",
+    "actualOccupancyPct": 88
+  },
+  "leases": [
+    "harbor-pine-dental-lease.pdf",
+    "northline-hardware-lease.pdf",
+    "saffron-table-lease.pdf",
+    "brightpath-tutoring-lease.pdf",
+    "cedar-oak-outfitters-lease.pdf"
+  ],
+  "gl": "maple-ridge-gl.csv",
+  "payments": "maple-ridge-payments.csv"
+}
